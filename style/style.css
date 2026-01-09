@@ -77,10 +77,12 @@
   padding: 6px 12px;
   border-radius: 1000px;
   margin-bottom: 16px;
-  display: inline-block;
+
   line-height: 100%;
   align-items: center;
   justify-content: center;
+  margin-left: 250px;
+  
 }
 
 .hero-content {
@@ -117,6 +119,23 @@
   display: flex;
   gap: 16px;
 }
+
+.H1
+{
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+.P1
+{
+  margin-left: 50px;
+}
+
+.hero-buttons
+{
+  margin-left: 50px;
+}
+
 
 .btn-1 {
   background: #22c55e;
@@ -173,7 +192,13 @@
   gap: 60px;
   align-items: center;
   justify-content: center; 
-  margin-top: 100px 50px;
+  
+}
+
+.label
+{ 
+  margin-left: 50px;
+  margin-top: 50px;
 }
 
 .solution-txt h2 {
@@ -183,6 +208,17 @@
   display: flex;
   
 }
+
+.H2
+{
+  margin-left: 150px;
+}
+
+.P2
+{
+margin-left: 1px;
+}
+
 
 
 .solution-txt ul {
