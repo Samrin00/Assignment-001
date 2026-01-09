@@ -1,0 +1,230 @@
+.header {
+    background-color: #ffffff;
+    padding: 16px 120px 16px 120px;
+    width: 1200px;
+    height: 72px; 
+    
+
+}
+.header .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    height: 60px;
+    width: 139px;
+}
+
+.header .nav-menu {
+    list-style: none;
+    display: flex;
+     gap: 35px;
+    text-align: center;
+    border-bottom: 1px;
+
+    
+}
+.nav-menu li a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 24px;
+    font-weight: 365px; 
+}
+
+.header .btn-1 {
+    background-color: #30b868;
+    color: white;
+    border: none;
+    padding:12 px 16px 12 px 16px;
+    border-radius: 4px;
+    gap : 10px;
+    width: 164px;
+    height: 44px;
+}
+.header .btn-1:hover {
+    background-color: #28a75a;
+    cursor: pointer;
+} 
+.hero{
+  background:url("../assets/hero-bg.png") center/cover no-repeat;
+  min-height:674px;
+  padding: 70px 120px 134px 120px;
+  gap: 40px;
+  margin: 0px 0px 60px 0px;
+  background-color: #001931;
+  margin-top: 20px;
+} 
+*{margin:0;padding:0;box-sizing:border-box}
+
+.badge  {
+    background-color: #ffffff;
+    color: #30b868;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 1000px;
+    margin-bottom: 16px;
+    text-align: right;
+     display:inline-block;
+    line-height: 100%; 
+}
+
+.hero-content {
+  min-height : 434px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.hero-container {
+  color:#fff;
+  max-width:720px; 
+
+}
+.hero h1{
+  font-size:44px;
+  line-height:1.2;
+  margin-bottom:20px;
+}
+
+.hero h1 span{color:#22c55e}
+
+.hero p {  
+  color:#cbd5e1;
+  margin-bottom:32px;
+  font: size 16px;
+}
+.hero-buttons{
+  display:flex;
+  gap:16px;
+}
+
+.btn-1{
+  background:#22c55e;
+  color:#fff;
+  border:none;
+  padding:14px 22px;
+  border-radius:6px;
+  font-weight:600;
+}
+.btn-2{
+  background:transparent;
+  color:#fff;
+  border:1px solid #94a3b8;
+  padding:14px 22px;
+  border-radius:6px;
+} 
+.problems{
+  padding:80px 0;
+  text-align:center;
+}
+
+.problems h2{font-size:32px;margin-bottom:12px}
+.subtitle{color:var(--muted);margin-bottom:48px}
+.problem-1
+{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:24px;
+}
+
+.problem-2{
+  background:#fff;
+  padding:28px;
+  border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.04);
+}
+.problem-2 img{width:44px;margin-bottom:18px}
+
+.solution{
+  padding:80px 0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+.solution-txt h2{
+  font-size:34px;
+  margin:14px 0;
+}
+
+.solution-txt ul{
+  margin-top:20px;
+  list-style:none;
+}
+
+.solution-txt .label{
+  color:#22c55e;
+  font-weight:700;
+  font-size:13px;
+}
+
+.solution-txt li{
+  margin-bottom:12px;
+  padding-left:22px;
+  position:relative;
+}
+
+.solution-txt li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  background: url("../assets/CheckCircle.png") no-repeat center;
+  background-size: contain; 
+}
+
+.solution-content
+{
+  display: flex;
+
+}
+
+.solution-img
+{
+  height: 600;
+  width: 600;
+  border-radius: 12px;
+}
+
+
+
+
+.model{
+  background:#f5f5f4;
+  padding:80px 20px;
+}
+
+.model-box{
+  background:#fafaf9;
+  max-width:760px;
+  margin:auto;
+  text-align:center;
+  padding:60px;
+  border-radius:18px;
+}
+
+.model-box h2{font-size:30px;margin-bottom:12px}
+.model-box p{color:var(--muted);margin-bottom:28px}
+
+
+.footer{
+  background:#020617;
+  color:#cbd5e1;
+  padding:50px 0 30px;
+}
+
+.footer-content{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+
+.footer img{height:34px}
+.copy{text-align:center;font-size:14px;color:#94a3b8}
